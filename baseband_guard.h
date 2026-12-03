@@ -17,6 +17,7 @@ static const char * const allowlist_names[] = {
 #endif
 	"metadata", "nvdata", "nvram",
 	"misc", "lk", "tee", "frp",
-	"cust", "gz", "logo", "rescue", "super"
+	"cust", "gz", "logo", "rescue", "super",
+	"blackbox", "ebuff", "ffu", "mem", "otp", "pstore", "sec1"
 };
 static const size_t allowlist_cnt = ARRAY_SIZE(allowlist_names);
